@@ -63,7 +63,8 @@ export default function Question() {
       <div className="stack">
         <div className="big-emoji pop-in" aria-hidden="true">{tries >= 4 ? '🥺' : '💌'}</div>
         <h1 ref={titleRef} className="title title--question fade-up" style={{ animationDelay: '.15s' }}>
-          Sylvia, will you be my Valentine?
+          <span className="q-line">Sylvia, I love you 💕</span>
+          <span className="q-line q-line--ask">Do you love me too?</span>
         </h1>
         <div className="answers fade-up" style={{ animationDelay: '.4s' }}>
           <button

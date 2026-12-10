@@ -169,27 +169,47 @@ h1 {
   transition: left 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), top 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-/* ---------- Intro bear ---------- */
-.bear-wrap {
+/* ---------- Intro bunny ---------- */
+.bunny-wrap {
   animation-name: pop-in;
 }
 
-.bear {
+.bunny {
   display: block;
-  animation: bob 2.6s ease-in-out infinite;
-  filter: drop-shadow(0 12px 18px rgba(201, 139, 94, 0.35));
-  max-width: 52vw;
+  max-width: 50vw;
   height: auto;
+  animation: bob 2.6s ease-in-out infinite;
+  filter: drop-shadow(0 12px 18px rgba(190, 160, 130, 0.35));
 }
 
-.bear__heart {
-  transform-origin: 100px 160px;
+.bunny__heart {
+  transform-origin: 100px 170px;
   animation: heartbeat 1.3s ease-in-out infinite;
 }
 
-.bear__eyes {
-  transform-origin: 100px 82px;
+.bunny__eyes {
+  transform-origin: 100px 86px;
   animation: blink 4s infinite;
+}
+
+.bunny__ear--l {
+  transform-origin: 70px 52px;
+  animation: ear-l 3s ease-in-out infinite;
+}
+
+.bunny__ear--r {
+  transform-origin: 130px 52px;
+  animation: ear-r 3s ease-in-out infinite;
+}
+
+@keyframes ear-l {
+  0%, 100% { transform: rotate(0); }
+  50% { transform: rotate(5deg); }
+}
+
+@keyframes ear-r {
+  0%, 100% { transform: rotate(0); }
+  50% { transform: rotate(-5deg); }
 }
 
 .big-emoji {
@@ -678,4 +698,14 @@ h1 {
   .shooting-star {
     display: none;
   }
+}
+
+.q-line {
+  display: block;
+  white-space: nowrap;
+}
+
+.q-line--ask {
+  margin-top: 6px;
+  font-size: clamp(24px, 7.2vw, 36px);
 }

@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-import Bear from '../components/Bear.jsx'
+import Bunny from '../components/Bunny.jsx'
 import FloatingHearts from '../components/FloatingHearts.jsx'
 
 export default function Intro() {
@@ -8,8 +8,8 @@ export default function Intro() {
     <main className="page page--pink">
       <FloatingHearts count={12} />
       <div className="stack">
-        <div className="bear-wrap pop-in">
-          <Bear size={190} />
+        <div className="bunny-wrap pop-in">
+          <Bunny size={180} />
         </div>
         <h1 className="title fade-up" style={{ animationDelay: '.25s' }}>
           Hi Sylvia 💕

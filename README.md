@@ -1,6 +1,6 @@
 # For Sylvia 💕
 
-A tiny love app: an intro, a question with a "No" button that runs away, a heart with confetti, and a "love you to the moon and back" night-sky ending.
+A tiny love app: an intro, an "I love you, do you love me too?" question with a "No" button that runs away, a heart with confetti, and a "love you to the moon and back" night-sky ending.
 
 Built with Vite + React (HashRouter, base `/for-sylvia/`). No logins, no backend, no data collection.
 
